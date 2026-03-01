@@ -1,44 +1,25 @@
-# vaccine-tracker-ui
+# Vaccine Tracker Application
 
-This template should help get you started developing with Vue 3 in Vite.
+A full-stack application built for the Amrita Technologies technical assignment. This tool allows healthcare providers to manage patient vaccination records efficiently.
 
-## Recommended IDE Setup
+## 🚀 Features
+- **Full CRUD Operations**: Create, Read, Update, and Delete vaccine records.
+- **Search & Filter**: Quickly find patients by name or vaccine type.
+- **Smart Date Logic**: Automatically calculates the next dose date (30 days later).
+- **Responsive UI**: Built with Vue.js 3 and Vite.
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+## 🛠️ Tech Stack
+- **Backend**: Java 17, Spring Boot, Spring Data JPA, H2 Database.
+- **Frontend**: Vue.js 3, Vite, Axios.
 
-## Recommended Browser Setup
+## 📋 How to Run
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
+### 1. Backend (Spring Boot)
+- Locate the backend project folder.
+- Run as a **Spring Boot App** in your IDE.
+- The API will be available at `http://localhost:8080`.
 
-## Customize configuration
-
-See [Vite Configuration Reference](https://vite.dev/config/).
-
-## Project Setup
-
-```sh
-npm install
-```
-
-### Compile and Hot-Reload for Development
-
-```sh
-npm run dev
-```
-
-### Compile and Minify for Production
-
-```sh
-npm run build
-```
-
-### Lint with [ESLint](https://eslint.org/)
-
-```sh
-npm run lint
-```
+### 2. Frontend (Vue.js)
+- Inside the main directory, run `npm install`.
+- Start the development server with `npm run dev`.
+- Open `http://localhost:5173` in your browser.
